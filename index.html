@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Kineto. This App ID is a public sandbox: it works on localhost and everything it makes is a test.
+     Get your own at https://orldo.com/developers and put it here and in kineto.json. -->
+<script src="https://orldo.com/sdk.js" data-app="app_000000000000000000000000"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Street Run | Kineto starter</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="game.js"></script>
+</head>
+<body>
+<canvas id="view" aria-label="Street Run, a three-lane running game"></canvas>
+<output id="score" aria-label="Score">0</output>
+<main id="panel">
+  <h1 id="title">Street Run</h1>
+  <p id="text">Collect the lights and miss the signs. Steer with the arrow keys, A and D, or tap the side you want.</p>
+  <button id="play" class="main" disabled>Loading</button>
+  <p id="receipt" role="status"></p>
+  <div id="after" hidden>
+    <button id="card">Share this run</button>
+    <button id="invite">Invite a friend to this street</button>
+  </div>
+  <details>
+    <summary>More</summary>
+    <div class="row">
+      <button id="skin">Gold skin, $4.99</button>
+      <button id="radio">Radio</button>
+    </div>
+    <form id="chat">
+      <label for="channel">Let a live chat steer with !left and !right</label>
+      <div class="row">
+        <input id="channel" placeholder="Twitch channel" autocomplete="off" spellcheck="false" maxlength="25">
+        <button id="open">Open a stream</button>
+      </div>
+      <button id="key" type="button" hidden>Copy the relay's key</button>
+    </form>
+    <p id="note" role="status"></p>
+  </details>
+</main>
+</body>
+</html>

@@ -1,0 +1,26 @@
+:root { --paper: #14130f; --panel: rgb(20 19 15 / .9); --field: #26231c; --edge: #7d7667; --ink: #f4f1ea; --dim: #c0b9aa; --gold: #f2b632; --sans: system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; overflow: clip; background: var(--paper); color: var(--ink); font: 16px/1.5 var(--sans); }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+#score { position: fixed; top: max(21px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); min-width: 89px; padding: 3px 21px; border-radius: 13px; background: var(--panel); text-align: center; font-size: 34px; font-weight: 700; font-variant-numeric: tabular-nums; pointer-events: none; }
+main { position: fixed; left: 50%; bottom: max(21px, env(safe-area-inset-bottom)); transform: translateX(-50%); width: min(377px, calc(100% - 26px)); max-height: calc(100% - 89px); overflow-y: auto; padding: 21px; border-radius: 13px; background: var(--panel); }
+main[hidden], [hidden] { display: none !important; }
+h1 { margin: 0 0 13px; font-size: 26px; line-height: 1.2; }
+p { margin: 0 0 13px; color: var(--dim); }
+p:empty { display: none; }
+a { color: var(--gold); }
+button, input { min-height: 44px; border-radius: 8px; font: 600 16px/1.2 var(--sans); }
+button { padding: 8px 13px; border: 1px solid var(--edge); background: transparent; color: var(--ink); cursor: pointer; }
+button:hover { background: var(--field); }
+button:disabled { opacity: .6; cursor: default; }
+button.main { width: 100%; border-color: var(--gold); background: var(--gold); color: var(--paper); }
+input { flex: 1 1 144px; min-width: 0; padding: 8px 13px; border: 1px solid var(--edge); background: var(--field); color: var(--ink); font-weight: 400; }
+input::placeholder { color: var(--dim); opacity: 1; }
+#receipt, #note { margin-top: 13px; }
+#after { display: grid; gap: 8px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; }
+details { margin-top: 13px; }
+summary { padding: 8px 0; cursor: pointer; }
+form { display: grid; gap: 8px; margin-top: 21px; }
+#key { justify-self: start; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }

@@ -1,0 +1,8 @@
+{
+  "format": "kineto-manifest/1",
+  "appId": "app_000000000000000000000000",
+  "origin": "https://your-game.example",
+  "sdk": "https://orldo.com/sdk.js",
+  "prices": [{ "itemId": "gold-skin", "usdMicro": 4990000 }],
+  "maxPerSecond": 100
+}
