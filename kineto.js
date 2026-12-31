@@ -1,4 +1,4 @@
-// Everything this game asks of Kineto, one function for each call. The reference is https://orldo.com/sdk/llms.txt
+// Everything this game asks of Kineto, one function for each call. The reference is https://kinetosdk.xyz/sdk/llms.txt
 // Every call can fail (no network, a refused score), so whoever calls these shows the error's message.
 const K = () => { if (!window.Kineto) throw new Error('sdk_not_loaded'); return window.Kineto }
 
